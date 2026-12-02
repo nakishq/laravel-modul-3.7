@@ -22,7 +22,7 @@ Route::get('/contact', function () {
     return view('pages.contact');
 });
 
-Route::get('/sapa', [SapaController::class, 'index']);
+// Route::get('/sapa', [SapaController::class, 'index']);
 Route::get('/mahasiswa', [MahasiswaController::class, 'index']);
 
 // --- ROUTE PRODUCT ---
